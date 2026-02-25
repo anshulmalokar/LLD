@@ -1,0 +1,37 @@
+1) Write down the functional requirements
+
+2) Identifying the key components
+The key components for a tic tac toe games are
+- Player
+- Board
+- Symbol
+
+3) Design Patterns we might use
+- Factory Design Pattern for the creation of player
+        - Humane Player
+        - AI Player
+- Strategy Pattern for defining how the players can move
+- Observer Pattern for sending out the notifications to all the observers
+- State Design patter for checking the current state of the game
+
+4) Problems on a high lvl we can see
+- We need to handle the switching of players
+- We need to make sure that the player don't make an incorrect move
+- We need to stop the game when one of the player has won
+
+6) Mental Model of the design
+    -  Core Entities
+       Board
+        Grid of Symbols
+        Size of the grid in x and y direction
+        Board will be having the game context for and it will handle what things we need to tell and what
+        things we need to skip
+
+
+5) Code
+    - Let's Define some core entities which we might use
+
+
+Design Patterns implemented for this particular function
+- State design pattern for changing the states of game
+- StrategyDesign pattern
